@@ -37,7 +37,7 @@
     "@eslint/eslintrc": "^3",
     "@faker-js/faker": "^9.8.0",
     "@playwright/test": "^1.42.1",
-    "@tailwindcss/postcss": "^4",
+    "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.3.0",
     "@testing-library/user-event": "^14.5.2",
@@ -63,7 +63,7 @@
     "postcss": "^8.4.35",
     "prettier": "^3.2.5",
     "tailwind-merge": "^2.2.1",
-    "tailwindcss": "^4",
+    "tailwindcss": "^4.3.5",
     "ts-jest": "^29.0.0",
     "ts-node": "^10.9.1",
     "typescript": "^5.0.0"
